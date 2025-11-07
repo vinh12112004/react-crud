@@ -1,0 +1,125 @@
+/* Container chính */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Input và form */
+input {
+    display: block;
+    margin-bottom: 10px;
+    padding: 8px 10px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: border-color 0.2s;
+}
+input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Nút bấm */
+button {
+    margin: 5px 5px 5px 0;
+    padding: 6px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s, color 0.2s;
+}
+button:hover {
+    opacity: 0.9;
+}
+
+/* Nút Thêm */
+.add-user button {
+    background-color: #28a745;
+    color: white;
+}
+
+/* Nút Sửa */
+.result-table button:first-child {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+/* Nút Xóa */
+.result-table button:last-child {
+    background-color: #dc3545;
+    color: white;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+/* Modal Content */
+.modal-content {
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    width: 350px;
+    max-width: 90%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    position: relative;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+/* Hover trên row */
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .modal-content,
+    .container {
+        padding: 15px;
+    }
+    th,
+    td {
+        font-size: 12px;
+        padding: 8px;
+    }
+    button {
+        font-size: 12px;
+        padding: 5px 10px;
+    }
+}
